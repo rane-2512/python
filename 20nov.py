@@ -24,3 +24,4 @@ def a(num):
     print("average=",int(average) if average.is_integer() else average)
 list=[10,20,30,40]
 a(list)
+a(list)
